@@ -6,7 +6,7 @@ recorders, and it lines everything up on one timeline — ready to export to
 
 ## Download
 
-**[⬇ Download CamHeard for macOS (.dmg)](https://github.com/zrjstudio/camheard-releases/releases/latest/download/CamHeard.dmg)**
+**[⬇ Download CamHeard for macOS (.dmg)](https://github.com/zrj-studio/camheard-releases/releases/latest/download/CamHeard.dmg)**
 
 - Requires a Mac with **Apple silicon** (M1 or later).
 - Signed & notarized by Apple. Open the `.dmg` and drag **CamHeard** into **Applications**.
