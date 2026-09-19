@@ -8,7 +8,7 @@ recorders, and it lines everything up on one timeline, ready to export to
 
 **[⬇ macOS (.dmg)](https://github.com/zrj-studio/camheard-releases/releases/latest/download/CamHeard.dmg)** · **[⬇ Windows (.exe)](https://github.com/zrj-studio/camheard-releases/releases/latest/download/CamHeard.exe)**
 
-- **macOS** — Apple silicon (M1 or later), macOS 11 Big Sur or newer. Signed and
+- **macOS** — Apple silicon (M1 or later), macOS 15 Sequoia or newer. Signed and
   notarized by Apple: open the `.dmg` and drag **CamHeard** into **Applications**.
 - **Windows** — Windows 10 or 11, 64-bit. Run the installer. It is not code-signed
   yet, so SmartScreen may warn: choose **More info → Run anyway**.
